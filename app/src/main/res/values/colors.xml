@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary Colors (Blue Theme) -->
+    <color name="primary_dark">#0F172A</color>
+    <color name="primary_blue">#1E3A8A</color>
+    <color name="primary_blue_variant">#2563EB</color>
+    <color name="accent_blue">#0284C7</color>
+    <color name="light_blue">#EFF6FF</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_normal">#0284C7</color>
+    <color name="priority_normal_bg">#E0F2FE</color>
+
+    <color name="priority_important">#D97706</color>
+    <color name="priority_important_bg">#FEF3C7</color>
+
+    <color name="priority_urgent">#DC2626</color>
+    <color name="priority_urgent_bg">#FEE2E2</color>
+
+    <!-- Neutral Colors -->
+    <color name="bg_light">#F8FAFC</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+    <color name="divider_color">#E2E8F0</color>
+
+    <!-- Standard Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="green_success">#16A34A</color>
+</resources>

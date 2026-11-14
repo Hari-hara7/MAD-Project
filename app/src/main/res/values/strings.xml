@@ -1,0 +1,38 @@
+<resources>
+    <string name="app_name">NoticePal</string>
+    <string name="app_tagline">Smart Digital College Notice Board</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Search &amp; Filter</string>
+    <string name="nav_bookmarks">Bookmarks</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_admin_dashboard">Dashboard</string>
+    <string name="nav_create_notice">Create Notice</string>
+
+    <!-- Departments -->
+    <string name="dept_all">All Departments</string>
+    <string name="dept_cse">CSE</string>
+    <string name="dept_ise">ISE</string>
+    <string name="dept_ece">ECE</string>
+    <string name="dept_aiml">AIML</string>
+    <string name="dept_civil">CIVIL</string>
+    <string name="dept_mech">MECHANICAL</string>
+
+    <!-- Categories -->
+    <string name="cat_all">All Categories</string>
+    <string name="cat_general">General</string>
+    <string name="cat_academic">Academic</string>
+    <string name="cat_examination">Examination</string>
+    <string name="cat_placement">Placement</string>
+    <string name="cat_events">College Events</string>
+    <string name="cat_workshop">Workshop</string>
+    <string name="cat_holiday">Holiday</string>
+    <string name="cat_assignment">Assignment Deadline</string>
+
+    <!-- Priorities -->
+    <string name="priority_all">All Priorities</string>
+    <string name="priority_normal">Normal</string>
+    <string name="priority_important">Important</string>
+    <string name="priority_urgent">Urgent</string>
+</resources>
